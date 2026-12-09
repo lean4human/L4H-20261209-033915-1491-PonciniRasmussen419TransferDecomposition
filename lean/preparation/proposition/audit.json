@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n = 3 the assertion includes both branches. The preceding n = 2 computation (4.86) explains the source cutoff.",
+      "clause": "domain",
+      "conclusion": "Each branch must have its own normalized tuple for each admitted n.",
+      "definitions": "RatFunc ℂ is the rational function field and β is the image of Polynomial.X under its canonical inclusion.",
+      "dependencies": "Conjecture 4.19 quantifies β as an indeterminate. The target uses Polynomial.X over RatFunc ℂ for the independent spectral variable u.",
+      "hypotheses": "The lower bound is exactly n ≥ 3. Over the function field the indeterminate β is nonzero, so the second branch is defined.",
+      "nonvacuity": "The all-defect matching is a link state for every n, and the β and u indeterminates occupy distinct coefficient levels.",
+      "quantifiers": "Every n ≥ 3 is included. The two-element Boolean index enumerates 0 and −2/β independently for each n.",
+      "scope_and_credit": "Both preprint versions give the same domain and two Hamiltonians in Conjecture 4.19 on p. 33.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An already paired adjacent pair contributes β times the old state. With exactly one adjacent defect, the displaced partner becomes the new defect.",
+      "clause": "representation",
+      "conclusion": "The direct sum is faithful over ℂ(β), so both an operator identity and polynomial annihilation can be tested in this matrix algebra.",
+      "definitions": "An involutive finite map encodes paired sites and fixed-point defects. The two order conditions exclude crossing arcs and defects under arcs. The matrix entry at row x and column y is the coefficient at x in the action on y.",
+      "dependencies": "Section 4.2, equations (4.10)–(4.24), gives the link-state modules and generic faithfulness. Proposition 4.13 identifies the minimal polynomials in the faithful representation.",
+      "hypotheses": "The generator reconnects former partners of adjacent sites. A closed loop contributes β, and joining two defects gives zero in a standard module.",
+      "nonvacuity": "The all-defect sector is one-dimensional, and adding the nonempty sectors gives the full direct sum.",
+      "quantifiers": "The same set of all link states is used at each admitted n, with no restriction to a single defect number.",
+      "scope_and_credit": "The diagram algebra may lose faithfulness upon specialization. The frozen assertion takes place over the field with β indeterminate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When j+k=n−2, the interval length is two and the recursion returns e_(j+1). For a three-site interval it returns (1+u e_(j+2)) e_(j+1) (1+u e_(j+2)).",
+      "clause": "interval",
+      "conclusion": "The recursion gives R_r ⋯ R_(j+2) e_(j+1) R_(j+2) ⋯ R_r and is inserted with weight u^(2k).",
+      "definitions": "The zero-based generator j is the paper's e_(j+1). Each extension of (4.41) on the right multiplies the shorter interval by 1 + u e_r on its top and bottom.",
+      "dependencies": "The local R-element is (4.25)–(4.26), and (4.41) shows the top and bottom rows with the same local factors. Equation (4.45) uses this weighted sum.",
+      "hypotheses": "The index r = n − k − 1 places the last local operator within the active block. The Finset ranges are n − 1 for j and n − 1 − j for k.",
+      "nonvacuity": "At n=3 the double sum includes R₂e₁R₂, u²e₁ and e₂. Expansion uses e₂e₁e₂=e₂.",
+      "quantifiers": "For each j and k with j + k ≤ n − 2, the interval has n − j − k active sites.",
+      "scope_and_credit": "The interval identifies the concrete strip transfer operator of the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At u=0 the geometric sum scalar is β and the spectral factor vanishes. The equality at the two other identity values follows from the same factor.",
+      "clause": "transfer",
+      "conclusion": "The left side of the frozen target multiplies the nonscalar part of this T by the constant polynomial f(β).",
+      "definitions": "The plus terms in (4.45) are β times the q-integer with n+1 terms and 2u times the q-integer with n terms, evaluated at u².",
+      "dependencies": "Proposition 4.4 and equations (4.44)–(4.45) give the scalar term and full transfer formula.",
+      "hypotheses": "The matrix construction applies the same scalar factor u(β+2u)(2+βu) to the double sum in (4.45).",
+      "nonvacuity": "The spectral factor is nonzero as a polynomial in u over ℂ(β), and the matrix polynomial equality holds coefficientwise.",
+      "quantifiers": "The transfer equation is an identity in the independent polynomial variable u for each n ≥ 3.",
+      "scope_and_credit": "This is the open-boundary Temperley–Lieb transfer operator in §4.3, with the diagram-basis decomposition proved by Poncini and Rasmussen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=3 the second branch has factor s⁻¹. Substituting s into (1+u²)(e₁+e₂)+u(e₁e₂+e₂e₁) reproduces (B.15).",
+      "clause": "hamiltonians",
+      "conclusion": "Exactly the normalized operators from (4.69) and (4.74) are used in the powers and in the degree calculation.",
+      "definitions": "The zero branch is the negative generator sum. The second is the residual evaluated at s=−2/β, scaled by s^(−(n−2)).",
+      "dependencies": "Proposition 4.12 gives (4.74). Its normalization identifies the branch −β/2 with −2/β, as reflected in the source's two-element set.",
+      "hypotheses": "The evaluation occurs over ℂ(β), with s invertible. The generic minimal-polynomial degree is computed for the resulting Hamiltonian.",
+      "nonvacuity": "In the first branch at u=0 the residual is the sum of e₁ through e_(n−1). The second uses the same residual with its stipulated nonzero normalization.",
+      "quantifiers": "Both Hamiltonians are used. The false branch denotes h₀ and the true branch denotes h evaluated at −2/β.",
+      "scope_and_credit": "Both principal Hamiltonians occur in the conjecture and in the frozen bilingual manuscript.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-defect sector is annihilated by h and the residual, so any expression for the residual in powers of h has zero identity coefficient.",
+      "clause": "powers",
+      "conclusion": "The upper exponent is l−1 as in (4.87). The scalar part of the transfer is stated separately.",
+      "definitions": "Here l is the natural degree of minpoly (RatFunc ℂ) h. Polynomial.C maps each entry of a constant matrix to a polynomial in u.",
+      "dependencies": "Equation (4.77) defines the actual generic degree. The bound c_n in (4.79) and conjectured simple spectrum in 4.15 are separate.",
+      "hypotheses": "Faithfulness preserves the annihilating ideal and hence the minimal polynomial. Finite-dimensionality ensures h is algebraic.",
+      "nonvacuity": "The powers of h below l are linearly independent over ℂ(β) by minimality and remain independent after extending to polynomials in u.",
+      "quantifiers": "The family is indexed by Fin (l−1) and assigns a numerator to every positive power below l.",
+      "scope_and_credit": "The all-n degree equality l=c_n is unnecessary for the target's normalization argument.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When f=1 the root condition is vacuous. The examples (4.88) and (4.90) illustrate denominators with and without roots.",
+      "clause": "normalization",
+      "conclusion": "Evaluation leaves u free, so the root condition forbids common β-factors of f and all u-coefficients of all numerators. This includes the repeated-root cases through common divisibility.",
+      "definitions": "The denominator is in ℂ[β]. Numerators lie in (ℂ[β])[u], and Polynomial.evalRingHom b acts on their β-coefficients.",
+      "dependencies": "The argument immediately following (4.96) requires some polynomial in u to survive each root b. Over ℂ each irreducible β-factor is linear.",
+      "hypotheses": "Monicity makes f nonzero. Its canonical inclusion into ℂ(β) is nonzero and clearing it preserves the polynomial identity.",
+      "nonvacuity": "Given residual membership, the monic least common multiple of the reduced denominators gives a tuple. The root condition excludes any extra common factor, proving uniqueness.",
+      "quantifiers": "There exists a unique pair of the monic denominator and complete numerator family in each branch. Every root b has some numerator nonzero after evaluation.",
+      "scope_and_credit": "Sections 4.7–4.8 supply the finite-dimensional degree and normalization. General residual membership for the two fixed Hamiltonians is the remaining mathematical issue.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c428d763bb4242455011bc4628063a1cba9ae659dcad2e525124fa5a59c50ac8",
+  "repository": "lean4human/L4H-20261209-033915-1491-PonciniRasmussen419TransferDecomposition",
+  "reviewer_operation": "site-review-lxovSApaiSHAr_PTPJ4VTGeTQlnie9Vl3ujMb95SqmQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen proposition matches Conjecture 4.19 (4.87) for every n≥3 and each of the two generic principal Hamiltonians. The direct sum of the standard modules is faithful over ℂ(β) by §4.2, so it reflects the algebra identity and the generic minimal polynomial. Resolving the two rows of (4.41) gives the interval product used in the Lean transfer formula. Multiplication by the monic f clears (4.87), and evaluation of the β-coefficients preserves the free variable u, as the paragraph following (4.96) requires. If the transfer residual is in ℂ(β)[u][h], minimal-polynomial independence, the all-defect sector and the monic least common denominator give the normalized tuple. The source establishes the transfer formula, a sufficient spectral criterion and finite checks. Generic membership for all lengths and both branches remains open in the examined evidence.",
+  "source_digest": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede",
+  "target_id": "proposition"
+}

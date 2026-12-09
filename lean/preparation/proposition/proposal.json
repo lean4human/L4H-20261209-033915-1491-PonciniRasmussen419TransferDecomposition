@@ -1,0 +1,112 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For each integer $n\\ge 3$, with $\\beta$ indeterminate",
+      "id": "domain",
+      "lean_fragment": "∀ n : ℕ, 3 ≤ n → ∀ branch : Bool,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the direct sum of the standard modules, with basis all planar link states",
+      "id": "representation",
+      "lean_fragment": "fun x y =>\n    if bound : i + 1 < n then",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with both products empty when $r=j+1$",
+      "id": "interval",
+      "lean_fragment": "r * PRTransfer.interval n β u j w * r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "T_n(u,\\beta)&=\\bigl(\\beta[n+1]_{u^2}+2u[n]_{u^2}\\bigr)1_n+u(\\beta+2u)(2+\\beta u)Q_n(u,\\beta)",
+      "id": "transfer",
+      "lean_fragment": "PRTransfer.spectralFactor β u • PRTransfer.residual n β u",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "h_0&=-\\sum_{j=1}^{n-1} e_j",
+      "id": "hamiltonians",
+      "lean_fragment": "(uStar ^ (n - 2))⁻¹ • PRTransfer.residual n β uStar",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for $1\\le i<l$",
+      "id": "powers",
+      "lean_fragment": "(h ^ (i.val + 1)).map Polynomial.C",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at least one polynomial $a_i^{n,u_*}(u,b)$ must be nonzero in $\\mathbb C[u]$",
+      "id": "normalization",
+      "lean_fragment": "(∀ b : ℂ, data.1.eval b = 0 →\n        ∃ i, (data.2 i).map (Polynomial.evalRingHom b) ≠ 0)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2912c7e3fb0b9ec372d82660443b759d3abd23cf",
+  "reading": {
+    "en": {
+      "contribution": "The target includes both Hamiltonians and every n ≥ 3. It fixes the scalar term and the range of positive powers using the actual generic minimal polynomial, and requires collective root exclusion for the normalized coefficients.",
+      "credit": "Xavier Poncini and Jørgen Rasmussen posed Conjecture 4.19 in arXiv:2206.14462v1 on 29 June 2022. The frozen citation is v2 of 12 July 2023, §4.8, p. 33, (4.87). The authors prove the transfer formula in Proposition 4.4 and report finite checks of the normalized decomposition for n=3,4,5,6 and n=3,4,5 in the respective branches.",
+      "motivation": "The transfer operators commute with two principal Hamiltonians of the Temperley–Lieb loop model. Conjecture 4.19 asks whether each one generates the transfer over the generic fugacity field, with a canonically reduced common denominator.",
+      "statement": "For each integer $n\\ge 3$, with $\\beta$ indeterminate and $l$ the degree of the minimal polynomial of $h_{u_*}$ over $\\mathbb C(\\beta)$, does each $u_*\\in\\{0,-2/\\beta\\}$ admit exactly one tuple consisting of a monic $f_{n,u_*}\\in\\mathbb C[\\beta]$ and polynomials $a_i^{n,u_*}\\in\\mathbb C[\\beta,u]$ for $1\\le i<l$ such that the following polynomial identity holds?\n\n$$\nT_n(u,\\beta)=\\bigl(\\beta[n+1]_{u^2}+2u[n]_{u^2}\\bigr)1_n+\n\\frac{u(\\beta+2u)(2+\\beta u)}{f_{n,u_*}(\\beta)}\n\\sum_{i=1}^{l-1}a_i^{n,u_*}(u,\\beta)h_{u_*}^{\\,i}.\n$$\n\nFor every $b\\in\\mathbb C$ with $f_{n,u_*}(b)=0$, at least one polynomial $a_i^{n,u_*}(u,b)$ must be nonzero in $\\mathbb C[u]$.",
+      "title": "Poncini–Rasmussen Conjecture 4.19 on the unique Temperley–Lieb transfer-operator decomposition"
+    },
+    "zh": {
+      "contribution": "目标涵盖每个 n≥3 及两个主哈密顿量，保留原式的标量项和由实际最小多项式次数决定的正幂范围，并要求分母的每个复根处至少有一个分子多项式非零。",
+      "credit": "Xavier Poncini 和 Jørgen Rasmussen 于 2022 年 6 月 29 日在 arXiv:2206.14462v1 提出猜想 4.19。冻结稿引用 2023 年 7 月 12 日的 v2 第 4.8 节第 33 页式 (4.87)。原作者证明了命题 4.4 的转移算子公式，并报告两个分支分别在 n=3、4、5、6 和 n=3、4、5 完成了规范分解的检验。",
+      "motivation": "Temperley–Lieb 环模型的转移算子与两个主哈密顿量交换。猜想 4.19 问在环权重为不定元时，能否分别用这两个哈密顿量表示转移算子，并得到规范化的公分母。",
+      "statement": "设整数 $n\\ge 3$，$\\beta$ 为不定元，$l$ 为 $h_{u_*}$ 在 $\\mathbb C(\\beta)$ 上的最小多项式的次数。对 $u_*\\in\\{0,-2/\\beta\\}$ 的每个取值，是否恰有一组首一多项式 $f_{n,u_*}\\in\\mathbb C[\\beta]$和多项式 $a_i^{n,u_*}\\in\\mathbb C[\\beta,u]$（$1\\le i<l$）满足下列多项式恒等式？\n\n$$\nT_n(u,\\beta)=\\bigl(\\beta[n+1]_{u^2}+2u[n]_{u^2}\\bigr)1_n+\n\\frac{u(\\beta+2u)(2+\\beta u)}{f_{n,u_*}(\\beta)}\n\\sum_{i=1}^{l-1}a_i^{n,u_*}(u,\\beta)h_{u_*}^{\\,i}.\n$$\n\n对 $f_{n,u_*}$ 的每个复根 $b$，至少有一个 $a_i^{n,u_*}(u,b)$ 在 $\\mathbb C[u]$ 中非零。",
+      "title": "Poncini–Rasmussen 关于 Temperley–Lieb 转移算子唯一分解的猜想 4.19"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-033915-1491-PonciniRasmussen419TransferDecomposition",
+  "review_scope": {
+    "boundary_cases": "At n=3 the direct computation in Appendix B and the reported (4.88) and (4.90) denominators cover both branches. If the monic denominator is 1, its root condition is vacuous. The target equality as a polynomial includes the zeros of its spectral factor.",
+    "correspondence": {
+      "conclusion": "There is exactly one pair of the monic f and the full family of polynomial numerators in β and u satisfying (4.87) and the collective root exclusion. The positive powers run from 1 through l−1.",
+      "correspondence": "Use zero-based indices on planar link states and the faithful sum of standard-module actions. RatFunc ℂ holds β and Polynomial (RatFunc ℂ) holds u. Multiplying by the constant f clears exactly the denominator of (4.87).",
+      "definitions": "The representation in (4.23) uses all the standard modules. The local R-element (4.25), interval (4.41) and transfer (4.45) give the polynomial residual. Equations (4.69), (4.74) and (4.77) define the two Hamiltonians and the degree l.",
+      "hypotheses": "For every natural n≥3 and for each u*=0 or −2/β, work over ℂ(β), with u independent of β. The relevant complex specializations b in the root condition apply to the polynomial numerators and denominator.",
+      "reviewer": "site-review-lxovSApaiSHAr_PTPJ4VTGeTQlnie9Vl3ujMb95SqmQ",
+      "scope": "The conjecture concerns generic fugacity for two fixed Hamiltonians. The spectral criterion 4.15, refined formulas B.3 and B.4, denominator factorization 4.20 and specialized exceptional sets have additional conditions or separate ranges.",
+      "source_statement": "Conjecture 4.19 of Xavier Poncini and Jørgen Rasmussen, arXiv:2206.14462v2 §4.8 p. 33, equation (4.87). Equations (4.95)–(4.97) specify the collective root condition. https://arxiv.org/pdf/2206.14462v2#page=33"
+    },
+    "dependencies": "Generic faithfulness and reflection of the minimal polynomial follow from §4.2 and Proposition 4.13. The target compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The source's Proposition 4.18 supplies a sufficient simple-spectrum criterion for membership.",
+    "domains": "Natural n≥3, the two Boolean-indexed principal Hamiltonians, rational functions in β over ℂ, polynomial u over that field, and complex roots b of the monic denominator.",
+    "nonvacuity": "Every standard-module index set includes the all-defect state. The indeterminates β and u and the nonzero monic denominator are interpreted in the specified polynomial ring and field. Both Hamiltonians have finite minimal-polynomial degrees.",
+    "preparer": "site-publication-2912c7e3fb0b9ec372d82660443b759d3abd23cf",
+    "reviewer": "site-review-lxovSApaiSHAr_PTPJ4VTGeTQlnie9Vl3ujMb95SqmQ",
+    "source_sha256": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede",
+    "target_digest": "7e11c6789662f3a2b0c37e51b0a8062a9f3fa1de9d0a99ddb5e88c73021b2787"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Xavier Poncini",
+      "Jørgen Rasmussen"
+    ],
+    "locator": "§4.8, p. 33, Conjecture 4.19 and (4.87). The positive-power bound is defined in (4.77) and collective root exclusion is used in (4.95)–(4.97).",
+    "path": "README.md",
+    "prior_credit": "Poncini and Rasmussen proved the diagram-basis formula in Proposition 4.4 and Corollary 4.6, and gave a sufficient spectral condition in Proposition 4.18. They report checking Conjecture 4.19 for n = 3, 4, 5, 6 at u* = 0 and n = 3, 4, 5 at u* = −2/β.",
+    "revision": "2912c7e3fb0b9ec372d82660443b759d3abd23cf",
+    "sha256": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede"
+  },
+  "source_digest": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede",
+  "sources": {
+    "README.md": {
+      "sha256": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Complex.Basic\nimport Mathlib.Data.Matrix.Basic\nimport Mathlib.FieldTheory.Minpoly.Basic\nimport Mathlib.FieldTheory.RatFunc.Basic\n\nopen scoped BigOperators\nopen Classical\n\n/-- A standard-module link state, with defects represented by fixed points.\nThe paired sites are noncrossing and no arc encloses a defect. -/\nabbrev PRTransfer.LinkState (n : ℕ) :=\n  {p : Fin n → Fin n //\n    Function.Involutive p ∧\n    (∀ a b, a < b → b < p a → p a < p b → False) ∧\n    (∀ a b, a < b → b < p a → p b ≠ b)}\n\nnoncomputable instance (n : ℕ) : Fintype (PRTransfer.LinkState n) := Fintype.ofFinite _\n\nabbrev PRTransfer.Operator (R : Type*) (n : ℕ) :=\n  Matrix (PRTransfer.LinkState n) (PRTransfer.LinkState n) R\n\ndef PRTransfer.reconnect {n : ℕ} (a b : Fin n) (p : Fin n → Fin n) (i : Fin n) : Fin n :=\n  if i = a then b\n  else if i = b then a\n  else if p i = a then if p b = b then i else p b\n  else if p i = b then if p a = a then i else p a\n  else p i\n\n/-- The adjacent cup-cap generator on the direct sum of all standard modules.\nThe index is zero-based. Closing a loop weighs β and joining two defects acts by zero. -/\nnoncomputable def PRTransfer.generator {R : Type*} [CommRing R] (n : ℕ) (β : R) (i : ℕ) :\n    PRTransfer.Operator R n :=\n  fun x y =>\n    if bound : i + 1 < n then\n      let a : Fin n := ⟨i, Nat.lt_trans (Nat.lt_succ_self i) bound⟩\n      let b : Fin n := ⟨i + 1, bound⟩\n      let p := y.val\n      if p a = b then\n        if x = y then β else 0\n      else if p a = a ∧ p b = b then 0\n      else if x.val = PRTransfer.reconnect a b p then 1 else 0\n    else 0\n\n/-- The interval tangle (4.41) on `w + 2` sites starting at site `j` (zero-based).\nAn additional site on the right adds the corresponding R-operator on each side. -/\nnoncomputable def PRTransfer.interval {R : Type*} [CommRing R] (n : ℕ) (β u : R) (j : ℕ) :\n    ℕ → PRTransfer.Operator R n\n  | 0 => PRTransfer.generator n β j\n  | w + 1 =>\n    let r := 1 + u • PRTransfer.generator n β (j + w + 1)\n    r * PRTransfer.interval n β u j w * r\n\n/-- The double sum in (4.45) and (4.74). -/\nnoncomputable def PRTransfer.residual {R : Type*} [CommRing R] (n : ℕ) (β u : R) :\n    PRTransfer.Operator R n :=\n  ∑ j ∈ Finset.range (n - 1), ∑ k ∈ Finset.range (n - 1 - j),\n    u ^ (2 * k) • PRTransfer.interval n β u j (n - (j + k + 2))\n\nnoncomputable def PRTransfer.scalarTerm {R : Type*} [CommRing R] (n : ℕ) (β u : R) : R :=\n  β * (∑ j ∈ Finset.range (n + 1), (u ^ 2) ^ j) +\n    2 * u * (∑ j ∈ Finset.range n, (u ^ 2) ^ j)\n\ndef PRTransfer.spectralFactor {R : Type*} [CommRing R] (β u : R) : R :=\n  u * (β + 2 * u) * (2 + β * u)\n\n/-- The standard-module image of the transfer operator by Proposition 4.4. -/\nnoncomputable def PRTransfer.transfer {R : Type*} [CommRing R] (n : ℕ) (β u : R) :\n    PRTransfer.Operator R n :=\n  PRTransfer.scalarTerm n β u • 1 +\n    PRTransfer.spectralFactor β u • PRTransfer.residual n β u\n\n/-- Equations (4.69) and (4.74), indexed by u* = 0 and u* = -2/β. -/\nnoncomputable def PRTransfer.hamiltonian (n : ℕ) (branch : Bool) :\n    PRTransfer.Operator (RatFunc ℂ) n :=\n  let β := algebraMap (Polynomial ℂ) (RatFunc ℂ) Polynomial.X\n  if branch then\n    let uStar := -(2 : RatFunc ℂ) / β\n    (uStar ^ (n - 2))⁻¹ • PRTransfer.residual n β uStar\n  else\n    -∑ i ∈ Finset.range (n - 1), PRTransfer.generator n β i\n\n/-- Conjecture 4.19, arXiv:2206.14462v2, equation (4.87).\nThe generic direct sum of standard modules is faithful. The equation below\nclears the monic denominator. Each root of the denominator must leave at\nleast one numerator nonzero as a polynomial in u, as in (4.96). -/\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 3 ≤ n → ∀ branch : Bool,\n    let h := PRTransfer.hamiltonian n branch\n    let l := (minpoly (RatFunc ℂ) h).natDegree\n    let toGeneric := algebraMap (Polynomial ℂ) (RatFunc ℂ)\n    let β : Polynomial (RatFunc ℂ) := Polynomial.C (toGeneric Polynomial.X)\n    let u : Polynomial (RatFunc ℂ) := Polynomial.X\n    ∃! data : Polynomial ℂ × (Fin (l - 1) → Polynomial (Polynomial ℂ)),\n      data.1.Monic ∧\n      (∀ b : ℂ, data.1.eval b = 0 →\n        ∃ i, (data.2 i).map (Polynomial.evalRingHom b) ≠ 0) ∧\n      Polynomial.C (toGeneric data.1) •\n          (PRTransfer.transfer n β u - PRTransfer.scalarTerm n β u • 1) =\n        PRTransfer.spectralFactor β u •\n          ∑ i : Fin (l - 1), (data.2 i).map toGeneric •\n            (h ^ (i.val + 1)).map Polynomial.C\n",
+    "state": "preparing",
+    "target_digest": "7e11c6789662f3a2b0c37e51b0a8062a9f3fa1de9d0a99ddb5e88c73021b2787"
+  },
+  "target_id": "proposition"
+}
