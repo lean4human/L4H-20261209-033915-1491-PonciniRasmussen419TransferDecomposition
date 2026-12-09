@@ -24,6 +24,30 @@
           "value": "该猜想给出两个主哈密顿量各自的规范有理系数，并用公分母圈定可能妨碍特化的有限参数集合。"
         }
       },
+      "review": {
+        "boundary_cases": "At n=3 the direct computation in Appendix B and the reported (4.88) and (4.90) denominators cover both branches. If the monic denominator is 1, its root condition is vacuous. The target equality as a polynomial includes the zeros of its spectral factor.",
+        "correspondence": {
+          "conclusion": "There is exactly one pair of the monic f and the full family of polynomial numerators in β and u satisfying (4.87) and the collective root exclusion. The positive powers run from 1 through l−1.",
+          "correspondence": "Use zero-based indices on planar link states and the faithful sum of standard-module actions. RatFunc ℂ holds β and Polynomial (RatFunc ℂ) holds u. Multiplying by the constant f clears exactly the denominator of (4.87).",
+          "definitions": "The representation in (4.23) uses all the standard modules. The local R-element (4.25), interval (4.41) and transfer (4.45) give the polynomial residual. Equations (4.69), (4.74) and (4.77) define the two Hamiltonians and the degree l.",
+          "hypotheses": "For every natural n≥3 and for each u*=0 or −2/β, work over ℂ(β), with u independent of β. The relevant complex specializations b in the root condition apply to the polynomial numerators and denominator.",
+          "reviewer": "site-review-lxovSApaiSHAr_PTPJ4VTGeTQlnie9Vl3ujMb95SqmQ",
+          "scope": "The conjecture concerns generic fugacity for two fixed Hamiltonians. The spectral criterion 4.15, refined formulas B.3 and B.4, denominator factorization 4.20 and specialized exceptional sets have additional conditions or separate ranges.",
+          "source_statement": "Conjecture 4.19 of Xavier Poncini and Jørgen Rasmussen, arXiv:2206.14462v2 §4.8 p. 33, equation (4.87). Equations (4.95)–(4.97) specify the collective root condition. https://arxiv.org/pdf/2206.14462v2#page=33"
+        },
+        "dependencies": "Generic faithfulness and reflection of the minimal polynomial follow from §4.2 and Proposition 4.13. The target compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The source's Proposition 4.18 supplies a sufficient simple-spectrum criterion for membership.",
+        "domains": "Natural n≥3, the two Boolean-indexed principal Hamiltonians, rational functions in β over ℂ, polynomial u over that field, and complex roots b of the monic denominator.",
+        "evidence": {
+          "audit_sha256": "f3b9997c0f3047bc1c64e7177c642a1008d8c8fc6fec4da614c685e434cc9c56",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c428d763bb4242455011bc4628063a1cba9ae659dcad2e525124fa5a59c50ac8"
+        },
+        "nonvacuity": "Every standard-module index set includes the all-defect state. The indeterminates β and u and the nonzero monic denominator are interpreted in the specified polynomial ring and field. Both Hamiltonians have finite minimal-polynomial degrees.",
+        "preparer": "site-publication-2912c7e3fb0b9ec372d82660443b759d3abd23cf",
+        "reviewer": "site-review-lxovSApaiSHAr_PTPJ4VTGeTQlnie9Vl3ujMb95SqmQ",
+        "source_sha256": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede",
+        "target_digest": "7e11c6789662f3a2b0c37e51b0a8062a9f3fa1de9d0a99ddb5e88c73021b2787"
+      },
       "source": {
         "authors": [
           "Xavier Poncini",
@@ -35,7 +59,7 @@
         "revision": "2912c7e3fb0b9ec372d82660443b759d3abd23cf",
         "sha256": "f9e03d5a3958ce2358440b89ccc8e6bb9514da349fbde7dee719dd198cf8fede"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7e11c6789662f3a2b0c37e51b0a8062a9f3fa1de9d0a99ddb5e88c73021b2787"
     }
   }
